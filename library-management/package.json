@@ -1,0 +1,15 @@
+{
+  "name": "simple-book-api",
+  "version": "1.0.0",
+  "description": "A simple book record management API using Node.js and Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["nodejs", "express", "books", "api"],
+  "author": "Mathesh",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
